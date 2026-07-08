@@ -1,6 +1,6 @@
 ## Hey 👋
 
-Nous sommes [Ednity](https://discord.gg/QjHCGyh2UT), un seveur discord français pour les développeurs !
+Nous sommes [Ednity](https://discord.gg/ednity), un seveur discord français pour les développeurs !
 <!--
 **ednityserver/ednityserver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
